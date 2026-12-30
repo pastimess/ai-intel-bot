@@ -1,0 +1,97 @@
+# 改这里就能换追踪领域。关键词用小写英文或中文，短词按整词匹配。
+timezone: Asia/Shanghai
+lookback_hours: 36
+paper_lookback_hours: 168
+output_dir: reports
+
+limits:
+  news: 12
+  oss: 8
+  papers: 6
+
+domains:
+  - id: llm
+    name: 大模型与智能体
+    keywords:
+      - llm
+      - chatgpt
+      - gpt
+      - claude
+      - gemini
+      - llama
+      - qwen
+      - deepseek
+      - mistral
+      - openai
+      - anthropic
+      - language model
+      - ai agent
+      - agentic
+      - multi-agent
+      - coding agent
+      - tool calling
+      - mcp
+      - rag
+      - transformer
+      - 大模型
+      - 智能体
+  - id: oss
+    name: 开源基础设施
+    keywords:
+      - open source
+      - open-weight
+      - open weight
+      - huggingface
+      - vllm
+      - sglang
+      - ollama
+      - llama.cpp
+      - pytorch
+      - cuda
+      - ggml
+      - inference
+      - 开源
+  - id: product
+    name: AI 产品
+    keywords:
+      - copilot
+      - cursor
+      - sora
+      - midjourney
+      - perplexity
+      - runway
+      - chatgpt
+
+sources:
+  hackernews:
+    enabled: true
+    min_points: 40
+    queries:
+      - LLM
+      - AI agent
+      - open source model
+  github:
+    enabled: true
+    queries:
+      - "llm OR deepseek OR qwen stars:>800 pushed:>={since}"
+      - "vllm OR sglang OR ollama stars:>500 pushed:>={since}"
+      - "topic:llm stars:>300 pushed:>={since}"
+      - "topic:ai-agents stars:>150 pushed:>={since}"
+    watch:
+      - vllm-project/vllm
+      - huggingface/transformers
+      - ollama/ollama
+      - ggml-org/llama.cpp
+      - sgl-project/sglang
+  arxiv:
+    enabled: true
+    query: "(cat:cs.CL OR cat:cs.AI OR cat:cs.LG) AND (all:language OR all:agent OR all:llm OR all:transformer)"
+  rss:
+    enabled: true
+    feeds:
+      - name: Hacker News 首页
+        url: https://hnrss.org/frontpage
+      - name: OpenAI News
+        url: https://openai.com/news/rss.xml
+      - name: Simon Willison
+        url: https://simonwillison.net/atom/everything/
