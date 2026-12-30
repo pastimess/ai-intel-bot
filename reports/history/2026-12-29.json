@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T16:14:14.706292+00:00",
+  "topic_weights": {
+    "大模型": 25.171,
+    "智能体": 9.136,
+    "开源权重": 7.293,
+    "推理加速": 5.343,
+    "多模态": 3.321,
+    "基础设施": 3.394,
+    "检索增强": 0.867
+  },
+  "counts": {
+    "news": 6,
+    "oss": 8,
+    "papers": 6,
+    "kept": 82
+  },
+  "items": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://news.ycombinator.com/item?id=51080837",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 2110.0
+    },
+    {
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://news.ycombinator.com/item?id=51086611",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 525.0
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 76.0
+    },
+    {
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 59.0
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 170459.0
+    },
+    {
+      "title": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 40267.0
+    },
+    {
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 99767.0
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 141053.0
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 191715.0
+    },
+    {
+      "title": "starixs/StarDive",
+      "url": "https://github.com/starixs/StarDive",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 1118.0
+    },
+    {
+      "title": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 48690.0
+    },
+    {
+      "title": "OrchestratorInc/agent-orchestrator",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 16267.0
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    }
+  ]
+}
