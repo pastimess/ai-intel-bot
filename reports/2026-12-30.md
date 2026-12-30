@@ -1,24 +1,24 @@
 # AI 情报日报 · 2026-12-30
 
-生成时间：2026-12-30 14:27（Asia/Shanghai）  
+生成时间：2026-12-30 14:35（Asia/Shanghai）  
 回溯：新闻和仓库 36 小时，论文近 7 天  
-写入：新闻 10 · 开源 8 · 论文 6 · 窗口内去重 88
+写入：新闻 10 · 开源 8 · 论文 6 · 窗口内去重 93
 
 ## 今日判断
 
-过去一个采集窗口写入 24 条信号：新闻 10、开源动态 8、论文 6。热度靠前的主题是 大模型（上升）、推理加速（上升）、开源权重（回落）。传播最广的新闻是「Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s」，来自 Hacker News 首页。关注列表里最近有推送的是 sgl-project/sglang。论文侧最新的一条是「Toner: Improving Muon and AdamW with Input Geometry」。今天优先跟进：大模型、推理加速、基础设施。
+过去一个采集窗口写入 24 条信号：新闻 10、开源动态 8、论文 6。热度靠前的主题是 大模型（上升）、智能体（持平）、推理加速（持平）。传播最广的新闻是「Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s」，来自 Hacker News 首页。关注列表里最近有推送的是 vllm-project/vllm。论文侧最新的一条是「Toner: Improving Muon and AdamW with Input Geometry」。今天优先跟进：大模型、开发工具。
 
 ## 技术趋势
 
 | 主题 | 热度 | 相对上一期 | 在说什么 |
 | --- | ---: | --- | --- |
-| 大模型 | 35.2 | 上升 | 通用语言模型和厂商模型 |
-| 推理加速 | 6.9 | 上升 | 推理服务、加速或 reasoning |
+| 大模型 | 33.8 | 上升 | 通用语言模型和厂商模型 |
+| 智能体 | 8.0 | 持平 | 工具调用、MCP 或多步代理 |
+| 推理加速 | 5.4 | 持平 | 推理服务、加速或 reasoning |
 | 开源权重 | 5.1 | 回落 | 可获取的权重或开源实现 |
-| 基础设施 | 4.8 | 上升 | GPU、服务化和推理引擎 |
-| 智能体 | 3.8 | 回落 | 工具调用、MCP 或多步代理 |
+| 基础设施 | 3.4 | 持平 | GPU、服务化和推理引擎 |
 | 多模态 | 3.0 | 持平 | 图像、视频或语音与文本一起出现 |
-| 开发工具 | 1.4 | 新出现 | 编程助手和应用框架 |
+| 开发工具 | 1.3 | 新出现 | 编程助手和应用框架 |
 
 热度是窗口内的加权提及：越新、互动越高，权重越大。它描述讨论分布，不是预测。
 
@@ -27,23 +27,23 @@
 ### 大模型与智能体
 
 1. **Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s**  
-   Hacker News 首页 · 494 分 · 12-29 23:45 · 123 评论  
+   Hacker News 首页 · 495 分 · 12-29 23:45 · 124 评论  
    https://github.com/simeronAI/marlin
 
-2. **Small, quirky, needy: building language models from scratch [video]**  
-   Hacker News 首页 · 254 分 · 12-30 00:30 · 32 评论  
-   https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
-
-3. **ChatGPT is not your friend**  
-   Hacker News 首页 · 156 分 · 12-30 09:09 · 173 评论  
+2. **ChatGPT is not your friend**  
+   Hacker News 首页 · 163 分 · 12-30 09:09 · 176 评论  
    http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
 
+3. **Small, quirky, needy: building language models from scratch [video]**  
+   Hacker News 首页 · 255 分 · 12-30 00:30 · 32 评论  
+   https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
+
 4. **Claude Opus 5.6 silently sabotaged project over its own ethical judgments**  
-   Hacker News 首页 · 72 分 · 12-30 12:39 · 28 评论  
+   Hacker News 首页 · 95 分 · 12-30 12:39 · 40 评论  
    https://news.ycombinator.com/item?id=51114459
 
 5. **Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?**  
-   Hacker News · 73 分 · 12-29 22:28 · 63 评论  
+   Hacker News · 74 分 · 12-29 22:28 · 63 评论  
    with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/ ) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One ca…  
    https://news.ycombinator.com/item?id=51104172
 
@@ -73,15 +73,15 @@
 
 ## 开源项目更新
 
-1. **sgl-project/sglang** · ★ 40.3k · Python · 关注列表  
-   最近推送 12-30 14:23  
-   SGLang is a high-performance serving framework for large language models and multimodal models.  
-   https://github.com/sgl-project/sglang
-
-2. **vllm-project/vllm** · ★ 99.9k · Python · 关注列表  
-   最近推送 12-30 14:21  
+1. **vllm-project/vllm** · ★ 99.9k · Python · 关注列表  
+   最近推送 12-30 14:34  
    A high-throughput and memory-efficient inference and serving engine for LLMs  
    https://github.com/vllm-project/vllm
+
+2. **sgl-project/sglang** · ★ 40.3k · Python · 关注列表  
+   最近推送 12-30 14:32  
+   SGLang is a high-performance serving framework for large language models and multimodal models.  
+   https://github.com/sgl-project/sglang
 
 3. **ggml-org/llama.cpp** · ★ 141.2k · C++ · 关注列表  
    最近推送 12-30 13:51  
@@ -98,20 +98,20 @@
    🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.  
    https://github.com/huggingface/transformers
 
-6. **ModelCloud/GPTQModel** · ★ 1.3k · Python  
-   最近推送 12-30 14:27  
-   LLM model quantization (compression) toolkit with HW acceleration support for Nvidia CUDA, AMD ROCm, Intel XPU, Tenstorrent, Huawei Ascent NPU, and Intel/AMD/Apple CPU via HF, vLL…  
-   https://github.com/ModelCloud/GPTQModel
+6. **agentic-os-org/ANOLISA** · ★ 712 · Rust  
+   最近推送 12-30 14:35  
+   ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) | Agentic OS with runtime, security, observability, and Tokenless response compression for lower token usag…  
+   https://github.com/agentic-os-org/ANOLISA
 
-7. **flyhero/antumi** · ★ 1.6k · TypeScript  
-   最近推送 12-30 14:27  
-   多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, le…  
-   https://github.com/flyhero/antumi
-
-8. **stablyai/orca** · ★ 223.9k · TypeScript  
-   最近推送 12-30 14:26  
+7. **stablyai/orca** · ★ 224k · TypeScript  
+   最近推送 12-30 14:35  
    Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.  
    https://github.com/stablyai/orca
+
+8. **FunplayAI/funplay-unity-mcp** · ★ 338 · C#  
+   最近推送 12-30 14:35  
+   The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.  
+   https://github.com/FunplayAI/funplay-unity-mcp
 
 ## 论文与研究
 
@@ -148,7 +148,7 @@
 ## 今天值得点开
 
 - 新闻热度最高：[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
-- 仓库有新提交：[sgl-project/sglang](https://github.com/sgl-project/sglang)
+- 仓库有新提交：[vllm-project/vllm](https://github.com/vllm-project/vllm)
 - 最新预印本：[Toner: Improving Muon and AdamW with Input Geometry](https://arxiv.org/abs/2612.47176v1)
 
 ## 采集状态

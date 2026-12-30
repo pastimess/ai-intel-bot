@@ -1,21 +1,21 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:27:09.182289+00:00",
+  "generated_at": "2026-12-30T06:35:47.554160+00:00",
   "topic_weights": {
-    "大模型": 35.156,
-    "智能体": 3.819,
-    "推理加速": 6.872,
+    "大模型": 33.806,
+    "智能体": 7.981,
+    "推理加速": 5.427,
+    "基础设施": 3.394,
     "多模态": 3.042,
-    "基础设施": 4.839,
     "开源权重": 5.066,
-    "开发工具": 1.444,
+    "开发工具": 1.272,
     "检索增强": 0.336
   },
   "counts": {
     "news": 10,
     "oss": 8,
     "papers": 6,
-    "kept": 88
+    "kept": 93
   },
   "items": [
     {
@@ -23,35 +23,35 @@
       "url": "https://github.com/simeronAI/marlin",
       "kind": "news",
       "source": "Hacker News 首页",
-      "engagement": 494.0
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "kind": "news",
-      "source": "Hacker News 首页",
-      "engagement": 254.0
+      "engagement": 495.0
     },
     {
       "title": "ChatGPT is not your friend",
       "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "kind": "news",
       "source": "Hacker News 首页",
-      "engagement": 156.0
+      "engagement": 163.0
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 255.0
     },
     {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://news.ycombinator.com/item?id=51114459",
       "kind": "news",
       "source": "Hacker News 首页",
-      "engagement": 72.0
+      "engagement": 95.0
     },
     {
       "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
       "url": "https://news.ycombinator.com/item?id=51104172",
       "kind": "news",
       "source": "Hacker News",
-      "engagement": 73.0
+      "engagement": 74.0
     },
     {
       "title": "Tell HN: I am still not convinced",
@@ -89,25 +89,25 @@
       "engagement": 1.0
     },
     {
-      "title": "sgl-project/sglang",
-      "url": "https://github.com/sgl-project/sglang",
-      "kind": "oss",
-      "source": "GitHub 关注",
-      "engagement": 40318.0
-    },
-    {
       "title": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
       "kind": "oss",
       "source": "GitHub 关注",
-      "engagement": 99856.0
+      "engagement": 99858.0
+    },
+    {
+      "title": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 40317.0
     },
     {
       "title": "ggml-org/llama.cpp",
       "url": "https://github.com/ggml-org/llama.cpp",
       "kind": "oss",
       "source": "GitHub 关注",
-      "engagement": 141239.0
+      "engagement": 141238.0
     },
     {
       "title": "ollama/ollama",
@@ -124,25 +124,25 @@
       "engagement": 170510.0
     },
     {
-      "title": "ModelCloud/GPTQModel",
-      "url": "https://github.com/ModelCloud/GPTQModel",
+      "title": "agentic-os-org/ANOLISA",
+      "url": "https://github.com/agentic-os-org/ANOLISA",
       "kind": "oss",
       "source": "GitHub",
-      "engagement": 1328.0
-    },
-    {
-      "title": "flyhero/antumi",
-      "url": "https://github.com/flyhero/antumi",
-      "kind": "oss",
-      "source": "GitHub",
-      "engagement": 1605.0
+      "engagement": 712.0
     },
     {
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "kind": "oss",
       "source": "GitHub",
-      "engagement": 223937.0
+      "engagement": 223961.0
+    },
+    {
+      "title": "FunplayAI/funplay-unity-mcp",
+      "url": "https://github.com/FunplayAI/funplay-unity-mcp",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 338.0
     },
     {
       "title": "Toner: Improving Muon and AdamW with Input Geometry",
