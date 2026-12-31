@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T04:45:51.826915+00:00",
+  "topic_weights": {
+    "大模型": 30.438,
+    "智能体": 11.182,
+    "推理加速": 4.839,
+    "多模态": 2.79,
+    "基础设施": 3.394,
+    "开源权重": 4.982,
+    "开发工具": 2.167
+  },
+  "counts": {
+    "news": 9,
+    "oss": 8,
+    "papers": 6,
+    "kept": 85
+  },
+  "items": [
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 862.0
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 482.0
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 248.0
+    },
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 115.0
+    },
+    {
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 42.0
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 40343.0
+    },
+    {
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 99932.0
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 192000.0
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 141361.0
+    },
+    {
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 170542.0
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 32338.0
+    },
+    {
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 17178.0
+    },
+    {
+      "title": "asklokesh/loki-mode",
+      "url": "https://github.com/asklokesh/loki-mode",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 1140.0
+    },
+    {
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/abs/2612.48927v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "url": "https://arxiv.org/abs/2612.48925v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "url": "https://arxiv.org/abs/2612.48917v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.48915v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://arxiv.org/abs/2612.48898v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
+      "url": "https://arxiv.org/abs/2612.48894v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    }
+  ]
+}
