@@ -72,3 +72,7 @@ python -m unittest discover -s tests -v
 ## 来源与边界
 
 只用公开接口：Hacker News Algolia、GitHub Search、arXiv API、公开 RSS。不登录、不抓私有数据。一个源超时或 404 不会让整份日报失败。
+
+## 相关项目
+
+- [adaptionlabs-free-credits](https://github.com/pastimess/adaptionlabs-free-credits)：Adaption Labs 平台介绍——训练自己的模型 + 一个 API 调用 DeepSeek/GLM/Qwen 等多个大模型，新账号 1,000 credits、邀请注册再 +250。中英双文。
