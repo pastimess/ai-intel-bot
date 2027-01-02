@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T04:35:16.153530+00:00",
+  "topic_weights": {
+    "智能体": 6.463,
+    "大模型": 23.053,
+    "开源权重": 7.435,
+    "推理加速": 8.132,
+    "多模态": 2.286,
+    "基础设施": 3.394,
+    "开发工具": 2.167,
+    "训练与对齐": 0.504
+  },
+  "counts": {
+    "news": 6,
+    "oss": 8,
+    "papers": 6,
+    "kept": 82
+  },
+  "items": [
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 391.0
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "kind": "news",
+      "source": "Hacker News 首页",
+      "engagement": 279.0
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 99.0
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "kind": "news",
+      "source": "Hacker News",
+      "engagement": 156.0
+    },
+    {
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "kind": "news",
+      "source": "Simon Willison",
+      "engagement": 1.0
+    },
+    {
+      "title": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 40383.0
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 141599.0
+    },
+    {
+      "title": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 192175.0
+    },
+    {
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 100048.0
+    },
+    {
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "kind": "oss",
+      "source": "GitHub 关注",
+      "engagement": 170628.0
+    },
+    {
+      "title": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 104225.0
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 34405.0
+    },
+    {
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "kind": "oss",
+      "source": "GitHub",
+      "engagement": 17238.0
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "https://arxiv.org/abs/2612.51130v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "https://arxiv.org/abs/2612.51114v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "https://arxiv.org/abs/2612.51103v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    },
+    {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "url": "https://arxiv.org/abs/2612.51096v1",
+      "kind": "paper",
+      "source": "arXiv",
+      "engagement": 1.0
+    }
+  ]
+}
